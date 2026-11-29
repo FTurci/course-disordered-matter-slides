@@ -171,21 +171,40 @@ plot_transition(npoints=50)
 
 :::: {.columns}
 ::: {.column width="62%"}
-Percolation on a tree ($z$ neighbours, no loops): each new site has $z-1$ neighbours, each occupied with probability $p$.
+Percolation on a tree: $z$ neighbours, no loops.
 
-- On average a site generates $p(z-1)$ new ones: branches die out if $p(z-1)<1$, grow forever if $>1$
+- Each site generates on average $p(z-1)$ new occupied sites: clusters die out if $p(z-1)<1$, grow forever if $>1$
 $$p_c=\frac{1}{z-1}$$
-- A branch is everything hanging off one bond: its first site is occupied with probability $p$ and carries $z-1$ identical sub-branches, so its mean number of occupied sites $T$ obeys
+- A branch (everything hanging off one bond) holds on average $T$ occupied sites: its first site is occupied with probability $p$ and carries $z-1$ identical sub-branches
 $$T=p\,[1+(z-1)T]\;\Rightarrow\;T=\frac{p}{1-p/p_c}$$
-- The cluster of the seed is the seed plus $z$ branches, so its mean size
+- The cluster of the seed is the seed plus $z$ branches: its mean size diverges at $p_c$
 $$S=1+zT\sim(p_c-p)^{-1}$$
-diverges at $p_c$, like the Ising susceptibility
-- Above $p_c$ ($z=3$): $P_\infty\simeq6\,(p-p_c)$ grows continuously from zero, so the transition is **second order** ($\beta=1$, mean field)
-
-This is the Flory-Stockmayer theory of gelation.
 :::
 ::: {.column width="38%"}
 ![](./figs/bethe_lattice.svg){width=100%}
+:::
+::::
+
+## Percolation on a tree: the order parameter
+
+:::: {.columns}
+::: {.column width="62%"}
+$P_\infty$: probability that a site belongs to the infinite cluster (the fraction in the largest cluster of the simulation).
+
+- For $z=3$, a branch is finite with probability $Q$: its first site is empty, or occupied with both sub-branches finite
+$$Q=1-p+pQ^2\;\Rightarrow\;Q=\frac{1-p}{p}\quad(p>p_c)$$
+- A site is in the infinite cluster if it is occupied and not all of its three branches are finite
+$$P_\infty=p\,(1-Q^3)\simeq6\,(p-p_c)$$
+- $P_\infty$ grows continuously from zero: the transition is **second order**, with $\beta=1$ (mean field)
+:::
+::: {.column width="38%"}
+| Percolation | Ising |
+|---|---|
+| $P_\infty$ | $m$ |
+| $S$ | $\chi$ |
+| $\xi$, size of finite clusters | correlation length |
+
+This is the Flory-Stockmayer theory of gelation.
 :::
 ::::
 

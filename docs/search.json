@@ -2335,6 +2335,13 @@
     "href": "soft-matter_gels.html#why-is-percolation-critical",
     "title": "Complex Disordered Systems",
     "section": "Why is percolation critical?",
-    "text": "Why is percolation critical?\n\n\nPercolation on a tree (z neighbours, no loops): each new site has z-1 neighbours, each occupied with probability p.\n\nOn average a site generates p(z-1) new ones: branches die out if p(z-1)&lt;1, grow forever if &gt;1 p_c=\\frac{1}{z-1}\nA branch is everything hanging off one bond: its first site is occupied with probability p and carries z-1 identical sub-branches, so its mean number of occupied sites T obeys T=p\\,[1+(z-1)T]\\;\\Rightarrow\\;T=\\frac{p}{1-p/p_c}\nThe cluster of the seed is the seed plus z branches, so its mean size S=1+zT\\sim(p_c-p)^{-1} diverges at p_c, like the Ising susceptibility\nAbove p_c (z=3): P_\\infty\\simeq6\\,(p-p_c) grows continuously from zero, so the transition is second order (\\beta=1, mean field)\n\nThis is the Flory-Stockmayer theory of gelation."
+    "text": "Why is percolation critical?\n\n\nPercolation on a tree: z neighbours, no loops.\n\nEach site generates on average p(z-1) new occupied sites: clusters die out if p(z-1)&lt;1, grow forever if &gt;1 p_c=\\frac{1}{z-1}\nA branch (everything hanging off one bond) holds on average T occupied sites: its first site is occupied with probability p and carries z-1 identical sub-branches T=p\\,[1+(z-1)T]\\;\\Rightarrow\\;T=\\frac{p}{1-p/p_c}\nThe cluster of the seed is the seed plus z branches: its mean size diverges at p_c S=1+zT\\sim(p_c-p)^{-1}"
+  },
+  {
+    "objectID": "soft-matter_gels.html#percolation-on-a-tree-the-order-parameter",
+    "href": "soft-matter_gels.html#percolation-on-a-tree-the-order-parameter",
+    "title": "Complex Disordered Systems",
+    "section": "Percolation on a tree: the order parameter",
+    "text": "Percolation on a tree: the order parameter\n\n\nP_\\infty: probability that a site belongs to the infinite cluster (the fraction in the largest cluster of the simulation).\n\nFor z=3, a branch is finite with probability Q: its first site is empty, or occupied with both sub-branches finite Q=1-p+pQ^2\\;\\Rightarrow\\;Q=\\frac{1-p}{p}\\quad(p&gt;p_c)\nA site is in the infinite cluster if it is occupied and not all of its three branches are finite P_\\infty=p\\,(1-Q^3)\\simeq6\\,(p-p_c)\nP_\\infty grows continuously from zero: the transition is second order, with \\beta=1 (mean field)\n\n\n\n\n\nPercolation\nIsing\n\n\n\n\nP_\\infty\nm\n\n\nS\n\\chi\n\n\n\\xi, size of finite clusters\ncorrelation length\n\n\n\nThis is the Flory-Stockmayer theory of gelation."
   }
 ]
