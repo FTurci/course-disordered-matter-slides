@@ -353,9 +353,13 @@ It also points to a **critical divergence**: as $s_{\rm conf}\to0$ at $T_K$, the
 Start again from the **cages**. Thanks to the separation of timescales we can coarse-grain space and time into regions that are **mobile** (a cage has just broken) or **immobile** (still caged).
 
 - At low $T$ mobile regions are rare, localised **excitations**, with concentration $c\simeq e^{-J/k_BT}$ ($J$: energy to create one). Their thermodynamics is trivial: no transition.
-- **Postulate** (kinetic constraint): an immobile region can relax only if a neighbouring region is mobile. Mobility **facilitates** mobility.
+- **Postulate** (kinetic constraint): an immobile region can relax only if a neighbouring region is mobile. Mobility **facilitates** mobility, and glassy dynamics is **heterogeneous** in space and time.
+- Below an **onset** temperature $T_o$, relaxation spreads through chains of facilitated moves, and one finds the **parabolic law** (up to a numerical factor)
+$$
+\ln\frac{\tau_\alpha}{\tau_o}\simeq \frac{J^2}{k_B^2}\left(\frac{1}{T}-\frac{1}{T_o}\right)^2
+$$
 
-Mobile and immobile regions coexist: glassy dynamics is **heterogeneous** in space and time. This **dynamical coexistence** can be formalised as a dynamical phase transition.
+Super-Arrhenius, but finite at every $T>0$: **no divergence**, no criticality.
 :::
 ::: {.column width="30%"}
 ![](./figs/facilitation.png)
@@ -363,25 +367,6 @@ Mobile and immobile regions coexist: glassy dynamics is **heterogeneous** in spa
 
 :::
 :::
-
-## Dynamical facilitation: hierarchical relaxation
-
-- Excitations are typically a distance $\ell\sim c^{-1/d_f}=e^{J/(d_f k_BT)}$ apart ($d_f$: their fractal dimension).
-- To relax a region, mobility has to be brought over a distance $\ell$ through a chain of facilitated moves. Because of the constraint, the chain is **hierarchical**, and its energy barrier grows only logarithmically with distance (e.g. the East model):
-$$
-\Delta E(\ell)\simeq\gamma\,J\ln\ell
-$$
-- With Arrhenius,
-$$
-\ln\tau_\alpha\simeq\frac{\Delta E(\ell)}{k_BT}\simeq\frac{\gamma}{d_f}\left(\frac{J}{k_BT}\right)^2
-$$
-- Facilitated dynamics sets in below an **onset** temperature $T_o$; measuring from there gives the **parabolic law**
-$$
-\ln\frac{\tau_\alpha}{\tau_o}\simeq \frac{\gamma}{d_f}\,\frac{J^2}{k_B^2}\left(\frac{1}{T}-\frac{1}{T_o}\right)^2
-$$
-
-Super-Arrhenius, because excitations get sparser on cooling and the barrier grows, but finite at every $T>0$: **no divergence**, no criticality.
-
 
 ## Demonstration of facilitated dynamics and dynamical heterogeneities
 
