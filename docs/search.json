@@ -977,7 +977,7 @@
     "href": "soft-matter_gels.html#critical-exponents-universal",
     "title": "Complex Disordered Systems",
     "section": "Critical Exponents: Universal",
-    "text": "Critical Exponents: Universal\nUniversal: Critical exponents independent of lattice details\nP_{\\infty}\\propto (p-p_c)^{\\beta},\\quad S\\propto|p-p_c|^{-\\gamma},\\quad \\xi\\propto|p-p_c|^{-\\nu}\n\n\n\nDimension d\n\\beta\n\\gamma\n\\nu\n\n\n\n\n2\n5/36\n43/18\n4/3\n\n\n3\n≈ 0.41\n≈ 1.80\n≈ 0.88\n\n\n≥6 (mean field)\n1\n1\n1/2\n\n\n\nGels require percolation for mechanical stability: the shear modulus vanishes as G\\sim(p-p_c)^t, t\\approx2 in 3D (de Gennes 1976)"
+    "text": "Critical Exponents: Universal\nUniversal: Critical exponents independent of lattice details\nP_{\\infty}\\propto (p-p_c)^{\\beta},\\quad S\\propto|p-p_c|^{-\\gamma},\\quad \\xi\\propto|p-p_c|^{-\\nu}\n\n\n\nDimension d\n\\beta\n\\gamma\n\\nu\n\n\n\n\n2\n5/36\n43/18\n4/3\n\n\n3\n≈ 0.41\n≈ 1.80\n≈ 0.88\n\n\n≥6 (mean field)\n1\n1\n1/2\n\n\n\nGels require percolation for mechanical stability. The shear modulus G is the ratio between a small shear stress and the shear strain it produces, \\sigma=G\\,\\epsilon: a liquid flows (G=0), a solid resists (G&gt;0). Above p_c the gel becomes solid, with\nG\\sim(p-p_c)^t,\\qquad t\\approx2 \\text{ in 3D (de Gennes 1976)}"
   },
   {
     "objectID": "soft-matter_gels.html#colloidal-gel-formation",

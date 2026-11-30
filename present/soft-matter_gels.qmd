@@ -235,7 +235,9 @@ $$P_{\infty}\propto (p-p_c)^{\beta},\quad S\propto|p-p_c|^{-\gamma},\quad \xi\pr
 | 3             | ≈ 0.41  | ≈ 1.80   | ≈ 0.88 |
 | ≥6 (mean field) | 1     | 1        | 1/2   |
 
-**Gels require percolation** for mechanical stability: the shear modulus vanishes as $G\sim(p-p_c)^t$, $t\approx2$ in 3D (de Gennes 1976)
+**Gels require percolation** for mechanical stability. The **shear modulus** $G$ is the ratio between a small shear stress and the shear strain it produces, $\sigma=G\,\epsilon$: a liquid flows ($G=0$), a solid resists ($G>0$). Above $p_c$ the gel becomes solid, with
+
+$$G\sim(p-p_c)^t,\qquad t\approx2 \text{ in 3D (de Gennes 1976)}$$
 
 ## Colloidal Gel Formation
 
